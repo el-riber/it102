@@ -1,0 +1,90 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Customer Food Order Form</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f5f5f5;
+            margin: 30px;
+        }
+
+        form {
+            background-color: white;
+            padding: 20px;
+            max-width: 400px;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+        }
+
+        input, select, textarea {
+            padding: 8px;
+            margin-top: 5px;
+            width: 90%;
+        }
+
+        button {
+            background-color: darkgreen;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Customer Food Order Form</h1>
+
+    <p>Please fill out the form below to place your food order.</p>
+
+    <form action="#" method="post">
+
+        <label for="firstName">First Name:</label>
+        <br>
+        <input type="text" id="firstName" name="firstName"
+               minlength="2" maxlength="30" required>
+
+        <br><br>
+
+        <label for="lastName">Last Name:</label>
+        <br>
+        <input type="text" id="lastName" name="lastName"
+               minlength="2" maxlength="30" required>
+
+        <br><br>
+
+        <label for="food">What would you like to order?</label>
+        <br>
+        <select id="food" name="food" required>
+            <option value="">Select your food</option>
+            <option value="chicken">Chicken</option>
+            <option value="beef">Beef</option>
+            <option value="fish">Fish</option>
+        </select>
+
+        <br><br>
+
+        <label for="allergies">Do you have any food allergies?</label>
+        <br>
+        <textarea id="allergies" name="allergies"
+                  rows="4" placeholder="List any allergies here"></textarea>
+
+        <br><br>
+
+        <button type="submit">Submit Order</button>
+
+    </form>
+
+    <p>
+        Learn more about food allergies
+        <a href="https://www.foodallergy.org/">here</a>.
+    </p>
+
+</body>
+</html>
